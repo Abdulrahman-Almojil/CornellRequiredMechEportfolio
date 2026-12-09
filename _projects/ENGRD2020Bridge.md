@@ -15,7 +15,7 @@ For ENGRD 2020, I was asked to design a bridge truss for the Ithaca community, w
 
 I decided to use trusses with hollow, circular cross sections, since those had equal buckling resistance from all sides and maximized the moment of inertia per unit area, but before I could calculate its dimensions, I had to design a system of trusses that worked reasonably well on paper. I took inspiration from existing trusses I've seen both in real life and in bridge building video games, as well as what worked within the intuition I had built up in class.
 
-![Shaded rendering of earlier version]({{ "/assets/images/2020drawing2.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Shaded rendering of earlier version]({{ "/assets/images/2020drawing2.jpg" | relative_url }}){: .inline-image-r style="width: 400px"}
 
 The unit distance is 1 meter between each point in the image, thus, the horizontal length of each truss is 2 meters, while the vertical length would be 2.4. These distances were decided so as to make the truss symmetrical and reasonable to calculate and design, as more than that would require more material for the added vertical lengths as well as installation problems. The height of the vertical trusses was then determined by dividing the length of the structure (12) by their number (5), netting us 2.4 meters in height. The width of the bridge remains the same, being 2 meters and connected by a truss at each point.
 
