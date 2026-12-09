@@ -5,7 +5,7 @@ description: Proposal for a bridge's truss configuration
 technologies:
   - Pen and Paper
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/2020drawing3.jpeg
+image: /assets/images/2020drawing3.jpg
 imagealt: very interesting image that gets me a lot of A pluses
 ---
 
